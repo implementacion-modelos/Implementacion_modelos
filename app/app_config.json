@@ -1,0 +1,141 @@
+{
+  "version_modelo": "1.0.0",
+  "fecha_entrenamiento": "2026-12-04",
+  "algoritmo": "XGBoost (CalibratedClassifierCV) · pipeline scikit-learn empaquetado con MLflow",
+  "metricas_evaluacion": {
+    "recall_top20": 0.524,
+    "precision_top20": 0.58,
+    "lift_top20": 2.62,
+    "average_precision": 0.567,
+    "roc_auc": 0.79,
+    "brier": 0.1332
+  },
+  "cupo": 0.2,
+  "umbral_alerta": 0.32683,
+  "python": "3.13.16",
+  "columnas": [
+    "id",
+    "limit_bal",
+    "sex",
+    "education",
+    "marriage",
+    "age",
+    "pay_1",
+    "pay_2",
+    "pay_3",
+    "pay_4",
+    "pay_5",
+    "pay_6",
+    "bill_amt1",
+    "bill_amt2",
+    "bill_amt3",
+    "bill_amt4",
+    "bill_amt5",
+    "bill_amt6",
+    "pay_amt1",
+    "pay_amt2",
+    "pay_amt3",
+    "pay_amt4",
+    "pay_amt5",
+    "pay_amt6"
+  ],
+  "tipos": {
+    "id": "int64",
+    "limit_bal": "float64",
+    "sex": "int64",
+    "education": "int64",
+    "marriage": "int64",
+    "age": "int64",
+    "pay_1": "int64",
+    "pay_2": "int64",
+    "pay_3": "int64",
+    "pay_4": "int64",
+    "pay_5": "int64",
+    "pay_6": "int64",
+    "bill_amt1": "float64",
+    "bill_amt2": "float64",
+    "bill_amt3": "float64",
+    "bill_amt4": "float64",
+    "bill_amt5": "float64",
+    "bill_amt6": "float64",
+    "pay_amt1": "float64",
+    "pay_amt2": "float64",
+    "pay_amt3": "float64",
+    "pay_amt4": "float64",
+    "pay_amt5": "float64",
+    "pay_amt6": "float64"
+  },
+  "numericas": {
+    "limit_bal": {
+      "min": 10000.0,
+      "max": 1000000.0,
+      "default": 140000.0
+    },
+    "age": {
+      "min": 21.0,
+      "max": 75.0,
+      "default": 34.0
+    },
+    "bill_amt1": {
+      "min": -154973.0,
+      "max": 964511.0,
+      "default": 22551.0
+    },
+    "bill_amt2": {
+      "min": -30000.0,
+      "max": 983931.0,
+      "default": 21657.0
+    },
+    "bill_amt3": {
+      "min": -157264.0,
+      "max": 1664089.0,
+      "default": 20340.0
+    },
+    "bill_amt4": {
+      "min": -81334.0,
+      "max": 891586.0,
+      "default": 19212.0
+    },
+    "bill_amt5": {
+      "min": -46627.0,
+      "max": 927171.0,
+      "default": 18305.0
+    },
+    "bill_amt6": {
+      "min": -339603.0,
+      "max": 961664.0,
+      "default": 17098.0
+    },
+    "pay_amt1": {
+      "min": 0.0,
+      "max": 493358.0,
+      "default": 2115.0
+    },
+    "pay_amt2": {
+      "min": 0.0,
+      "max": 1684259.0,
+      "default": 2006.0
+    },
+    "pay_amt3": {
+      "min": 0.0,
+      "max": 896040.0,
+      "default": 1810.0
+    },
+    "pay_amt4": {
+      "min": 0.0,
+      "max": 400046.0,
+      "default": 1500.0
+    },
+    "pay_amt5": {
+      "min": 0.0,
+      "max": 417990.0,
+      "default": 1500.0
+    },
+    "pay_amt6": {
+      "min": 0.0,
+      "max": 528666.0,
+      "default": 1500.0
+    }
+  },
+  "sex_default": 2
+}
